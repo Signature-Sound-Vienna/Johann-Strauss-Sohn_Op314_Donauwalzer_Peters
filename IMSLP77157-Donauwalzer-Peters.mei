@@ -11782,7 +11782,7 @@
                               <note xml:id="no147p2" accid.ges="s" dur="4" oct="4" pname="c" stem.dir="up"/>
                            </layer>
                            <layer xml:id="l1jsagwr" n="2">
-                              <note xml:id="nrovw9a" accid.ges="f" dur="4" oct="4" pname="b" stem.dir="down"/>
+                              <note xml:id="nrovw9a" dur="4" oct="4" pname="b" stem.dir="down"/>
                               <space xml:id="s6udke6" dur="4"/>
                            </layer>
                         </staff>
