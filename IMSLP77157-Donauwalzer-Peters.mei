@@ -482,13 +482,13 @@
                   <staffGrp xml:id="s1ny9wgb">
                      <staffGrp xml:id="shzhqah" bar.thru="true">
                         <grpSym xml:id="gnowhr2" symbol="brace"/>
-                        <staffDef xml:id="P1" lines="5" n="1" ppq="24">
+                        <staffDef xml:id="P1" lines="5" n="1">
                            <instrDef xml:id="i19w9q2v" midi.channel="0" midi.instrnum="0" midi.volume="78.00%"/>
                            <clef xml:id="c1v5vnru" line="2" shape="G"/>
                            <keySig xml:id="k17v0g0p" sig="3s"/>
                            <meterSig xml:id="mifgw1w" count="6" unit="8"/>
                         </staffDef>
-                        <staffDef xml:id="P2" lines="5" n="2" ppq="24">
+                        <staffDef xml:id="P2" lines="5" n="2">
                            <instrDef xml:id="iruvdx4" midi.channel="1" midi.instrnum="0" midi.volume="78.00%"/>
                            <clef xml:id="c1f8ro9w" line="4" shape="F"/>
                            <keySig xml:id="k1k5m54u" sig="3s"/>
