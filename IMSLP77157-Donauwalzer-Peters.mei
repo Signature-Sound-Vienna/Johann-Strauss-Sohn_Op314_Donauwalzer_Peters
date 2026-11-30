@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="https://music-encoding.org/schema/5.0/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+<mei xmlns="http://www.music-encoding.org/ns/mei" xml:id="mtzj04g1" meiversion="5.0">
    <meiHead xml:id="m1y066gj">
       <fileDesc xml:id="f9ga7al">
          <titleStmt xml:id="t1l6vawq">
-            <title>An der schönen blauen Donau</title>
-            <respStmt>
-               <persName role="composer">Johann Strauß, op. 314 (1867)</persName>
-               <persName role="encoder" enddate="2024-09-27T16:14:18">Werner Goebl</persName>
+            <title xml:id="tme1p7n2">An der schönen blauen Donau</title>
+            <respStmt xml:id="r9c4a2z1">
+               <persName xml:id="p66koc1" role="composer">Johann Strauß, op. 314 (1867)</persName>
+               <persName xml:id="pkr0d0j1" enddate="2024-09-27T16:14:18" role="encoder">Werner Goebl</persName>
             </respStmt>
          </titleStmt>
          <pubStmt xml:id="pvva1e0">
-            <date isodate="2024-09-27" type="encoding-date">2024-09-27</date>
+            <date xml:id="dkltwum2" isodate="2024-09-27" type="encoding-date">2024-09-27</date>
          </pubStmt>
       </fileDesc>
       <encodingDesc xml:id="e6k4jza">
@@ -21,7 +21,7 @@
                <name xml:id="nrqplcx">Verovio</name>
                <p xml:id="p3fq6d">Transcoded from MusicXML</p>
             </application>
-            <application xml:id="a9eo9gz1" enddate="2026-04-22T16:52:29" startdate="2024-09-27T16:25:10" version="1.2.12">
+            <application xml:id="a9eo9gz1" enddate="2026-11-30T11:34:12" startdate="2024-09-27T16:25:10" version="1.6.4">
                <name xml:id="nkyeegr1">mei-friend</name>
                <p xml:id="p4yeohn2">First edit by mei-friend 1.0.16, 19 September 2024.</p>
             </application>
@@ -474,9 +474,9 @@
             <score xml:id="szpirc1">
                <scoreDef xml:id="s114mzck">
                   <pgHead xml:id="p1kqm33o">
-                     <rend xml:id="r9si9d2" halign="center" valign="top" fontsize="small" fontstyle="italic">Dem Wiener Männergesangverein gewidmet<lb /></rend>
-                     <rend xml:id="r9si9d3" halign="center" valign="top" fontsize="xx-large"><lb />An der schönen blauen Donau</rend>
-                     <rend xml:id="r9si9d4" halign="center" valign="top" fontsize="large"><lb />Le beau Danube bleu ~ Blue Danube</rend>
+                     <rend xml:id="r9si9d2" fontsize="small" fontstyle="italic" halign="center" valign="top">Dem Wiener Männergesangverein gewidmet<lb xml:id="lt1j5i51"/></rend>
+                     <rend xml:id="r9si9d3" fontsize="xx-large" halign="center" valign="top"><lb xml:id="lisehv2"/>An der schönen blauen Donau</rend>
+                     <rend xml:id="r9si9d4" fontsize="large" halign="center" valign="top"><lb xml:id="lcd7b6g1"/>Le beau Danube bleu ~ Blue Danube</rend>
                      <rend xml:id="r13zug4z" halign="right" valign="bottom">Johann Strauß, op. 314 (1867)</rend>
                   </pgHead>
                   <staffGrp xml:id="s1ny9wgb">
@@ -3403,7 +3403,7 @@
                            </staff>
                            <staff xml:id="sbck3ze" n="2">
                               <layer xml:id="l0uod201" n="1">
-                                 <chord xml:id="cipacr1" dots="1"  dur="2" stem.dir="down">
+                                 <chord xml:id="cipacr1" dots="1" dur="2" stem.dir="down">
                                     <note xml:id="nzbpsc3" accid.ges="s" oct="3" pname="f"/>
                                     <note xml:id="nzbqsc3" accid.ges="s" oct="4" pname="c"/>
                                  </chord>
@@ -7275,7 +7275,9 @@
                               <layer xml:id="l1i1rvsh" n="1">
                                  <chord xml:id="c1skgld5" dur="4" stem.dir="down">
                                     <note xml:id="n8aoelp" oct="4" pname="a"/>
-                                    <note xml:id="n4jspfl" accid="s" oct="5" pname="c"/>
+                                    <note xml:id="n4jspfl" oct="5" pname="c">
+                                       <accid xml:id="a05hory2" accid="s"/>
+                                    </note>
                                     <note xml:id="nzsqxri" oct="5" pname="e"/>
                                  </chord>
                                  <beam xml:id="b1feph5f">
@@ -11969,7 +11971,7 @@
                            <layer xml:id="l1t8mca8" n="1">
                               <note xml:id="n1tr5mmr" dots="1" dur="2" oct="5" pname="d" stem.dir="down"/>
                            </layer>
-                           <layer n="2">
+                           <layer xml:id="lc9ieth" n="2">
                               <rest xml:id="rmw2073" dur="4" oloc="5" ploc="a"/>
                               <rest xml:id="rmw207o" dur="4" oloc="5" ploc="a"/>
                               <note xml:id="npvdaaq" dur="8" grace="unacc" oct="5" pname="d" stem.dir="up"/>
